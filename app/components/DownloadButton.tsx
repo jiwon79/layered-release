@@ -84,7 +84,7 @@ export default function DownloadButton() {
             key={index}
             href={asset.browser_download_url}
             download
-            className="flex items-center justify-between rounded-xl hover:bg-gray-50 border border-gray-200 px-2 py-1 transition-colors duration-150 no-underline cursor-pointer"
+            className="flex items-center justify-between rounded-xl hover:bg-gray-100 border border-gray-200 px-2 py-1 transition-colors duration-150 no-underline cursor-pointer"
             title={`Download ${asset.name}`}
           >
             <div className="flex items-center gap-3">
